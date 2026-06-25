@@ -1,0 +1,12 @@
+q:marina beach chennai
+img:https://plus.unsplash.com/premium_photo-1669632824384-53941833a6a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8bWFyaW5hJTIwYmVhY2glMjBjaGVubmFpfGVufDB8fHx8MTc3NDUzODc4Nnww&ixlib=rb-4.1.0&q=80&w=1080
+q:meenakshi amman temple
+img:https://plus.unsplash.com/premium_photo-1697729444936-8c6a6f643312?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8bWVlbmFrc2hpJTIwYW1tYW4lMjB0ZW1wbGV8ZW58MHx8fHwxNzc0NTM4Nzg4fDA&ixlib=rb-4.1.0&q=80&w=1080
+q:ooty hills
+img:https://plus.unsplash.com/premium_photo-1712489841581-4cc57290148d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8b290eSUyMGhpbGxzfGVufDB8fHx8MTc3NDUzODc5MHww&ixlib=rb-4.1.0&q=80&w=1080
+q:kodaikanal lake
+img:https://plus.unsplash.com/premium_photo-1667146088460-9c99e594e16b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8a29kYWlrYW5hbCUyMGxha2V8ZW58MHx8fHwxNzc0NTM4NzkyfDA&ixlib=rb-4.1.0&q=80&w=1080
+q:mahabalipuram
+img:https://plus.unsplash.com/premium_photo-1697729536647-4e23a32dd324?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8bWFoYWJhbGlwdXJhbXxlbnwwfHx8fDE3NzQ1Mzg3OTR8MA&ixlib=rb-4.1.0&q=80&w=1080
+q:rameswaram beach
+img:https://images.unsplash.com/photo-1736885053972-ac49df5553b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8cmFtZXN3YXJhbSUyMGJlYWNofGVufDB8fHx8MTc3NDUzODc5Nnww&ixlib=rb-4.1.0&q=80&w=1080
